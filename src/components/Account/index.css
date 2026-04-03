@@ -1,0 +1,114 @@
+.account-page {
+  background-color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.account-page .header-nav {
+  background-color: #0a0a0a;
+}
+
+.account-content {
+  flex: 1;
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 48px 32px;
+  box-sizing: border-box;
+}
+
+.account-heading {
+  font-size: 36px;
+  font-weight: 700;
+  color: #000000;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #d0d0d0;
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Each row: label on left, values on right — horizontal */
+.account-row {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 28px 0;
+  border-bottom: 1px solid #d0d0d0;
+  gap: 80px;
+}
+
+.account-label {
+  font-size: 16px;
+  color: #8c8c8c;
+  min-width: 140px;
+  flex-shrink: 0;
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+}
+
+.account-row-values {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.account-value {
+  font-size: 16px;
+  color: #000000;
+  line-height: 1.8;
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+}
+
+.plan-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+}
+
+.plan-badge {
+  border: 1.5px solid #000000;
+  padding: 3px 10px;
+  font-size: 14px;
+  color: #000000;
+  border-radius: 2px;
+  font-weight: 500;
+  font-family: 'Roboto', sans-serif;
+}
+
+.account-logout-btn {
+  background-color: #e50914;
+  color: #ffffff;
+  border: none;
+  padding: 14px 48px;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 4px;
+  margin-top: 48px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  cursor: pointer;
+  font-family: 'Roboto', sans-serif;
+}
+
+.account-logout-btn:hover {
+  background-color: #c40812;
+}
+
+@media screen and (max-width: 767px) {
+  .account-content {
+    padding: 32px 20px;
+  }
+
+  .account-row {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .account-label {
+    min-width: unset;
+  }
+}

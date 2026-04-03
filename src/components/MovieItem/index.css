@@ -1,0 +1,32 @@
+/* MovieItem is used inside grid containers (Popular, Search) */
+/* The grid parent controls columns — MovieItem just fills its cell */
+
+.movie-item-li {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.movie-item-link {
+  text-decoration: none;
+  cursor: pointer;
+  outline: none;
+  display: block;
+  width: 100%;
+}
+
+.movie-item-poster {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  border: none;
+  border-radius: 8px;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.2s ease;
+}
+
+.movie-item-poster:hover {
+  transform: scale(1.04);
+}

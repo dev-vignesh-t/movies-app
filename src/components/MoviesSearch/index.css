@@ -1,0 +1,50 @@
+.movies-search-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  border: 1.5px solid #ffffff;
+  border-radius: 2px;
+  overflow: hidden;
+  background: transparent;
+}
+
+.search-input {
+  background: transparent;
+  border: none;
+  padding: 7px 12px;
+  color: #ffffff;
+  font-size: 14px;
+  width: 180px;
+  outline: none;
+  font-family: 'Roboto', sans-serif;
+}
+
+.search-input::placeholder {
+  color: #aaaaaa;
+}
+
+.search-input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.search-icon-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-left: 1.5px solid #ffffff;
+  padding: 7px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.search-icon {
+  color: #ffffff;
+  font-size: 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .search-input {
+    width: 220px;
+  }
+}
